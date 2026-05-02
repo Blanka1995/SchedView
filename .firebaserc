@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "schedview",
+    "dev": "schedview"
+  },
+  "targets": {},
+  "etags": {}
+}
